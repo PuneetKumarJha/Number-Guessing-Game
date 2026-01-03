@@ -1,0 +1,26 @@
+#include <stdio.h>
+#include<stdlib.h>
+#include<time.h>
+int main(){
+    int random_number ;
+    int Guessed_number;
+    int Number_of_guesses = 0;
+    srand(time(0));
+     random_number = (rand()%100)+1;
+ // printf("Random number: %d\n",random_number);
+   
+  do {
+    printf("Guess the Number:\n",Guessed_number);
+    scanf("%d",&Guessed_number); 
+    if(Guessed_number<random_number){
+        printf("Higher number please\n");
+    }
+    else if (Guessed_number>random_number)  {
+        printf("lower number please\n");
+    } else printf("Congrats!!\n");
+    Number_of_guesses++;
+  } while (Guessed_number != random_number);
+  printf("you guessed the number in %d guesses",Number_of_guesses);
+
+return 0;
+}
